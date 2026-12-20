@@ -11,7 +11,7 @@
   <Overview>A private, self-hosted Brigata AI agent + Studio that runs entirely on your Unraid box. No cloud dependency and no inbound connection required — you reach it on your LAN. The only outbound traffic is to the Anthropic API for the model (your key). Password login; embedded Postgres persisted to appdata.</Overview>
   <Category>Productivity: Tools: HomeAutomation:</Category>
   <WebUI>http://[IP]:[PORT:3030]/</WebUI>
-  <Icon>https://brigata.ai/favicon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/CritterX/brigata-studio2go-unraid/main/images/maintainer-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <DonateText/>
